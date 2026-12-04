@@ -18,41 +18,42 @@ latest_posts:
   enabled: false
 ---
 
+## AI Safety and Alignment
+
+The idea of 'superintelligent' AI has, until recently, seemed firmly in the realm of science fiction. However, models are now being used to tackle longstanding mathematical problems, produce formally verified proofs, and identify weaknesses in areas such as lattice-based cryptography. Recent examples include AI-assisted proofs relating to the Riemann hypothesis [1] and finite-time blow-up solutions to the Navier–Stokes equations [2, 3], and the discovery of weaknesses in post-quantum cryptographic systems [4]. These developments are exciting, but they also raise a concern that I find increasingly difficult to ignore: our ability to produce results may be advancing faster than our ability to understand and verify them.
+
+A formally verified proof can establish that a result is correct without necessarily giving us a human-understandable account of why it is true. The recent Lean formalisation of the Riemann hypothesis is a striking example: although the proof has been formally verified, understanding the mathematical ideas behind it remains a substantial challenge [1]. I am uneasy with the apparent willingness to accept machine-verified results without human understanding. As AI systems become more capable and less transparent, how can we retain meaningful oversight and control of their behaviour? How can we trust their outputs when the data, training processes and internal workings are increasingly inaccessible to anyone outside a handful of frontier labs?
+
+My concerns are not restricted to frontier models working on research-level projects. I see AI being incorporated into all aspects of society, from the legal system and healthcare to hiring and the handling of personal information. The 'black box' nature of these models can make it easier for individuals and organisations to shift accountability for their decisions onto an AI system. This is particularly concerning given the evidence that models can inherit biases from their training data [5] and fail to generalise when applied to data or environments that differ from those on which they were trained [6].
+
+These problems have increasingly occupied my thoughts, and I feel compelled to find a way to apply my background in mathematical physics to make a positive contribution as AI becomes increasingly integrated into our world.
+
 ## My Background
 
-I'm a mathematical physicist by training — I did my PhD in theoretical physics at the Australian National University and
-then held a postdoctoral position at NYU Abu Dhabi. I spent my academic career studying the geometry and topology of
-string theory, particularly anything related to T-duality. I was driven by a desire to understand what the universe
-would look like from the perspective of a stringy probe. A partial answer is given by things like generalized geometry
-and $$L_\infty$$-algebroids (or better yet $$L_\infty$$-groupoids). Lots of fun mathematics, but the impact was difficult
-to see and explain.
+I have a PhD in Theoretical Physics from the Australian National University and subsequently held a postdoctoral position at NYU Abu Dhabi. My academic research focused on the mathematical structures underlying string theory, particularly generalised geometry, higher gauge theory, and T-duality. Much of my work involved exploring what constitutes the appropriate mathematical description of a physical system. For example, the notion of equivalence for strings is different from that for point particles, and this leads to different notions of geometry and symmetry. I particularly enjoyed investigating these differences and the unexpected mathematical structures that emerge when we reconsider some of the assumptions underlying familiar physical theories.
 
-I have also spent some time working in industry. I have worked as a consultant doing meteorological and dispersion
-modelling to predict the impact of proposed mining projects. The impact was clear: I was working to ensure ground-level
-concentrations of harmful chemicals (things like NO$$_x$$, SO$$_x$$ and other small particulate matter) stayed within safe
-limits. Unfortunately, if the results suggested elevated concentrations, the solution was more dispersion — not a
-reduction of emissions. I also worked for New Zealand's electricity grid owner and operator. I was primarily carrying
-out cost-benefit analysis to ensure that New Zealanders were getting the best value for money for investments made to
-meet the nation's upcoming electrification needs. This was important work but I did miss getting to flex my physics and
-mathematics research skills. Like many people with my background, I had a brief foray into finance.
+After academia, I moved into industry, where I worked on applied modelling and infrastructure investment. As an environmental consultant, I used meteorological and atmospheric dispersion models to assess the impact of emissions from proposed industrial developments. I later joined New Zealand's electricity grid operator, where I worked on economic modelling and cost-benefit analysis for major infrastructure investments. These roles gave me experience using quantitative methods to address practical problems, evaluate competing options and inform decisions involving significant financial and societal consequences.
 
-## AI Safety and Alignment Research
+## Research Interests
 
-I'm now moving into AI safety and alignment research, because it's a field where research-level mathematics can have a
-real-world impact. As AI systems become more capable, understanding what they have actually learned, and what they are
-actually optimising for, matters a great deal. There are open scientific questions about structure: what models
-represent, how, and whether we can verify output. My dispersion-modelling work left me with a clear picture of the
-failure mode alignment worries about: when the target is a measured quantity, the cheapest fix is often to optimise for
-the measurement rather than deal with the thing it was meant to track. I'd like to spend the next stage of my research
-career making sure the systems we build act in ways we actually intend.
+I am interested in how mathematical ideas can help us understand increasingly capable AI systems and establish meaningful guarantees about their behaviour. In particular, I see three areas where I would like to apply my background in mathematical physics.
 
-Recently I completed the **Iliad Intensive**, a four-week, full-time course in foundational AI alignment research at the
-London Initiative for Safe AI (LISA).
+**Mathematical structure and representations.** To understand what AI systems are doing, we need ways of describing how they represent information, store internal state and construct models of the world. I am interested in whether these representations and the computations performed on them have an underlying algebraic or geometric structure. An important question is that of equivalence, which can arise in several different forms: when do different representations encode the same information, when do different implementations perform the same computation, and when can two systems be considered equivalent in terms of their observable behaviour? Understanding these distinctions is important for identifying which properties of a system are intrinsic and which depend on how we choose to describe it.
 
-I'm interested in how learned models represent concepts and world models, and in what mathematical structure can tell us
-about that. Questions I'm currently thinking about include:
+**Compositional systems.** Understanding general AI systems, including generative and agentic systems, requires more than understanding individual models. We need frameworks for identifying their components, describing the interactions between them, and understanding the feedback loops that arise as they operate. I am particularly interested in whether category-theoretic constructions can provide a principled mathematical language for describing and reasoning about such systems. Ultimately, this should help us understand how properties of individual components relate to the behaviour of the larger system.
 
-- what happens when a model has to pack more concepts than it has room to store independently (superposition), and
-  whether that overlap explains why training in one area changes behaviour in another;
-- whether geometric and gauge-theoretic tools, such as holonomy, give useful invariants of learned representations;
-- how to describe AI systems precisely in terms of machines, preferences and world models.
+**Reliability, control and alignment.** Making progress on AI safety requires more than empirical observations about system behaviour. We need precise mathematical descriptions and results that allow us to establish meaningful guarantees about the reliability and behaviour of AI systems, and whether they act in accordance with our intentions. This includes understanding how those guarantees are affected by interactions between components, changes in the environment and adaptation over time.
+
+## References
+
+[1] Alpöge, L. (2026). _The Riemann Hypothesis_ (announcement of an AI-assisted proof and its Lean formalisation). [Announcement](https://alpo.ge/remark.pdf). See also Michael Rubinstein's [resource page](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) for Lean verification and subsequent expository work.
+
+[2] OpenAI (2026). _On the Navier–Stokes Millennium Prize Problem_. [https://openai.com/index/navier-stokes-solution/](https://openai.com/index/navier-stokes-solution/)
+
+[3] Bastounis, A., Circelli, F. and Hansen, A. C. (2026). _Navier–Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs_. [arXiv:2610.08144](https://arxiv.org/abs/2610.08144).
+
+[4] Anthropic (2026). _Discovering cryptographic weaknesses with Claude_. [https://www.anthropic.com/research/discovering-cryptographic-weaknesses](https://www.anthropic.com/research/discovering-cryptographic-weaknesses).
+
+[5] Centre for Data Ethics and Innovation (2020). _Review into bias in algorithmic decision-making_. [https://www.gov.uk/government/publications/cdei-publishes-review-into-bias-in-algorithmic-decision-making/main-report-cdei-review-into-bias-in-algorithmic-decision-making](https://www.gov.uk/government/publications/cdei-publishes-review-into-bias-in-algorithmic-decision-making/main-report-cdei-review-into-bias-in-algorithmic-decision-making).
+
+[6] Tamang, L., Bouadjenek, M. R., Dazeley, R. and Aryal, S. (2025). _Handling Out-of-Distribution Data: A Survey_. IEEE Transactions on Knowledge and Data Engineering, 37(10), 5948–5966. [https://doi.org/10.1109/TKDE.2025.3592614](https://doi.org/10.1109/TKDE.2025.3592614).

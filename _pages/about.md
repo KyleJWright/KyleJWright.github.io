@@ -26,6 +26,8 @@ A formally verified proof can establish that a result is correct without necessa
 
 My concerns are not restricted to frontier models working on research-level projects. I see AI being incorporated into all aspects of society, from the legal system and healthcare to hiring and the handling of personal information. The 'black box' nature of these models can make it easier for individuals and organisations to shift accountability for their decisions onto an AI system. This is particularly concerning given the evidence that models can inherit biases from their training data [5] and fail to generalise when applied to data or environments that differ from those on which they were trained [6].
 
+Of the potential risks from increasingly capable AI, I am particularly concerned about hidden misalignment: the possibility that a system might behave as though it is aligned with our intentions while pursuing goals that conflict with them [7, 8]. A sufficiently capable system could conceal its misalignment until it had acquired enough autonomy and resources to take control, at which point there might be very little we could do to regain control, even if humanity were united in opposition [7, 9]. Ideally, we would be able to understand and verify a system's internal objectives and decision-making. In the nearer term, however, we may have to rely on evaluating its behaviour across a sufficiently broad range of situations [10]. I am also concerned about the concentration of power that accompanies the development and deployment of increasingly capable AI. The organisations and governments developing these systems face commercial and geopolitical pressures that may not align with what is best for humanity or the planet [11, 12].
+
 These problems have increasingly occupied my thoughts, and I feel compelled to find a way to apply my background in mathematical physics to make a positive contribution as AI becomes increasingly integrated into our world.
 
 ## My Background
@@ -57,3 +59,15 @@ I am interested in how mathematical ideas can help us understand increasingly ca
 [5] Centre for Data Ethics and Innovation (2020). _Review into bias in algorithmic decision-making_. [https://www.gov.uk/government/publications/cdei-publishes-review-into-bias-in-algorithmic-decision-making/main-report-cdei-review-into-bias-in-algorithmic-decision-making](https://www.gov.uk/government/publications/cdei-publishes-review-into-bias-in-algorithmic-decision-making/main-report-cdei-review-into-bias-in-algorithmic-decision-making).
 
 [6] Tamang, L., Bouadjenek, M. R., Dazeley, R. and Aryal, S. (2025). _Handling Out-of-Distribution Data: A Survey_. IEEE Transactions on Knowledge and Data Engineering, 37(10), 5948–5966. [https://doi.org/10.1109/TKDE.2025.3592614](https://doi.org/10.1109/TKDE.2025.3592614).
+
+[7] Hubinger, E., van Merwijk, C., Mikulik, V., Skalse, J. and Garrabrant, S. (2019). _Risks from Learned Optimization in Advanced Machine Learning Systems_. [arXiv:1906.01820](https://arxiv.org/abs/1906.01820).
+
+[8] Greenblatt, R. et al. (2024). _Alignment Faking in Large Language Models_. [arXiv:2412.14093](https://arxiv.org/abs/2412.14093).
+
+[9] Carlsmith, J. (2022). _Is Power-Seeking AI an Existential Risk?_ [arXiv:2206.13353](https://arxiv.org/abs/2206.13353).
+
+[10] Balesni, M. et al. (2024). _Towards Evaluations-Based Safety Cases for AI Scheming_. [Report](https://www.apolloresearch.ai/s/Toward_evaluations_based_safety_cases_for_AI_scheming-yzlc.pdf).
+
+[11] OECD (2026). _Artificial Intelligence Markets: Recent Developments and Competition Issues_. OECD Publishing. [https://doi.org/10.1787/d531d73f-en](https://doi.org/10.1787/d531d73f-en).
+
+[12] Gertz, G. and Kilcrease, E. (2026). _Who Will Make Money on AI? A Discussion Paper on Aligning Commercial Incentives with National Security Interests_. Center for a New American Security. [Report](https://www.cnas.org/publications/reports/who-will-make-money-on-ai).

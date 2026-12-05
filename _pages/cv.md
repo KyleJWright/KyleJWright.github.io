@@ -13,8 +13,7 @@ I am a mathematical physicist working on AI safety and alignment, with a particu
 research in string theory focused on understanding the appropriate notions of geometry and topology, where the natural mathematical structures
 depend on what it means for two physical descriptions to be equivalent. I am interested in how similar considerations of equivalence and
 invariance can inform our understanding of AI systems, with an eye to applications in safety and alignment. My current projects combine
-theoretical work with empirical investigations of neural networks, drawing on both my academic background and industry experience to
-real-world applications.
+theoretical work with empirical investigations of neural networks, drawing on both my academic background and industry experience and applying them to real-world applications.
 
 ## Research interests
 
@@ -30,7 +29,7 @@ real-world applications.
 **[Machines, Preferences, and World Models](/notes/)** <span style="float: right">Oct 2026 – present</span><br>
 Independent theoretical research, London
 
-- Investigated the assumptions underlying probabilistic language prediction by developing a more general framework for predictors and
+- Investigated the assumptions underlying probabilistic language prediction by considering a more general framework for predictors and
   examining the conditions under which different mathematical structures emerge.
 - Synthesised established results from state-machine theory, category theory, and probability theory to investigate the relationship
   between observable behaviour and internal representations.

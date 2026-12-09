@@ -3,7 +3,7 @@ layout: page
 title: Squeezing belief geometries
 description: Reproducing the belief-state simplex of Shai et al. in a small transformer, then squeezing it into a residual stream too narrow to hold it
 img: assets/img/projects/squeezing-belief-geometries-card.png
-importance: 1
+importance: 2
 github: https://github.com/KyleJWright/squeezing-belief-geometries
 ---
 

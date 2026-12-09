@@ -2,7 +2,7 @@
 layout: page
 title: On the geometry of activation plateaus and feature-specific error correction
 description: Mathematical investigations into activation plateau geometry, feature representations and the identifiability of feature-specific error correction
-img: assets/img/projects/activation-plateau-geometry.png
+img: assets/img/projects/activation-plateau-geometry-card.png
 importance: 1
 ---
 

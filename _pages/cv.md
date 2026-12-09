@@ -11,9 +11,7 @@ description: Research, publications, experience and education.
 
 I am a mathematical physicist working on AI safety and alignment, with a particular interest in the mathematical foundations of AI. My academic
 research in string theory focused on understanding the appropriate notions of geometry and topology, where the natural mathematical structures
-depend on what it means for two physical descriptions to be equivalent. I am interested in how similar considerations of equivalence and
-invariance can inform our understanding of AI systems, with an eye to applications in safety and alignment. My current projects combine
-theoretical work with empirical investigations of neural networks, drawing on both my academic background and industry experience and applying them to real-world applications.
+depend on what it means for two physical descriptions to be equivalent. I am interested in how similar considerations of equivalence and invariance can inform our understanding of AI systems. My current projects combine theoretical work with empirical investigations of neural networks, drawing on my academic background and applied modelling experience.
 
 ## Research interests
 
@@ -29,8 +27,7 @@ theoretical work with empirical investigations of neural networks, drawing on bo
 **[Machines, Preferences, and World Models](/notes/)** <span style="float: right">Oct 2026 – present</span><br>
 Independent theoretical research, London
 
-- Investigated the assumptions underlying probabilistic language prediction by considering a more general framework for predictors and
-  examining the conditions under which different mathematical structures emerge.
+- Investigated the assumptions underlying probabilistic language prediction through a general framework for predictors, examining the conditions under which different mathematical structures emerge.
 - Synthesised established results from state-machine theory, category theory, and probability theory to investigate the relationship
   between observable behaviour and internal representations.
 
@@ -56,8 +53,7 @@ Bradbury Group (volunteer research lab), remote
 **Iliad Intensive: Technical AI Alignment** <span style="float: right">Sep – Oct 2026</span><br>
 London Initiative for Safe AI (LISA), London
 
-- Four-week full-time programme covering learning theory, interpretability, agent foundations, and computational mechanics through
-  mathematical exercises, derivations, and research paper discussions.
+- Four-week, full-time course in foundational AI alignment, covering ML engineering; deep learning theory (physics for deep learning, training dynamics, singular learning theory, data attribution); interpretability (mechanistic interpretability, computational mechanics, world models, abstractions and latents); agency (decision theory, reinforcement learning, Solomonoff induction, AIXI, agent foundations); alignment in theory and practice, debate, steganography, and backdoors. Combined mathematical exercises, coding, and paper discussions with two rounds of research proposals.
 
 **BlueDot Impact: Technical AI Safety certificate** <span style="float: right">Nov 2026</span>
 
@@ -74,9 +70,8 @@ New York University Abu Dhabi, UAE
 **MSI Kick-start Postdoctoral Fellow** <span style="float: right">2018 – 2019</span><br>
 Australian National University, Canberra
 
-- Extended doctoral research on symmetry and duality in string theory, investigating Lie algebroid gauging of nonlinear sigma models.
-- Derived necessary and sufficient conditions for gauging, proved local existence of gauging structures, and established limitations for
-  extending T-duality.
+- Extended doctoral research on symmetry and duality in string theory through Lie algebroid gauging of nonlinear sigma models.
+- Derived necessary and sufficient conditions for gauging, proved local existence of gauging structures, and identified limitations on extending T-duality.
 
 **Summer Research Scholar** <span style="float: right">2011</span><br>
 University of Otago
